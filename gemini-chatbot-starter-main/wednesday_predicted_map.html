@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_91409b4bd9ff1418344fc0368e32e252 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_91409b4bd9ff1418344fc0368e32e252" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_91409b4bd9ff1418344fc0368e32e252 = L.map(
+                "map_91409b4bd9ff1418344fc0368e32e252",
+                {
+                    center: [40.645921143980736, -73.7802667803751],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3f9ca64c8a901425568051220c10ee0b = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca target=\"_blank\" href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca target=\"_blank\" href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+            var circle_marker_ed1ffc429135be8f3f241d88d5b816eb = L.circleMarker(
+                [40.645921143980736, -73.7802667803751],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_6998e6c4decaa8269d0b999f526a3fed = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_b3d0ca6fc66bdb6f4ce900ed67165dc3 = $(`<div id="html_b3d0ca6fc66bdb6f4ce900ed67165dc3" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 132 pickups<br>8:00 - 103 pickups<br>9:00 - 114 pickups<br>10:00 - 97 pickups<br>11:00 - 106 pickups</div>`)[0];
+                popup_6998e6c4decaa8269d0b999f526a3fed.setContent(html_b3d0ca6fc66bdb6f4ce900ed67165dc3);
+            
+        
+
+        circle_marker_ed1ffc429135be8f3f241d88d5b816eb.bindPopup(popup_6998e6c4decaa8269d0b999f526a3fed)
+        ;
+
+        
+    
+    
+            var circle_marker_1854f12ec2949218e4dfa4dcc5283b64 = L.circleMarker(
+                [40.64668779102706, -73.79059834133389],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_3dcf24caa3853af23915d6080d4d0871 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_fd3feebee55c75dbc17c9d791462d5ff = $(`<div id="html_fd3feebee55c75dbc17c9d791462d5ff" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 34 pickups<br>8:00 - 30 pickups<br>9:00 - 42 pickups<br>10:00 - 36 pickups<br>11:00 - 38 pickups</div>`)[0];
+                popup_3dcf24caa3853af23915d6080d4d0871.setContent(html_fd3feebee55c75dbc17c9d791462d5ff);
+            
+        
+
+        circle_marker_1854f12ec2949218e4dfa4dcc5283b64.bindPopup(popup_3dcf24caa3853af23915d6080d4d0871)
+        ;
+
+        
+    
+    
+            var circle_marker_aa623ae603efed3189734bf71dc40e85 = L.circleMarker(
+                [40.665507282000135, -73.94931856461757],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_75512bb6bf30d1cf8c9867d928cfe74a = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_34edf34b5298613b8b5953c74d88804a = $(`<div id="html_34edf34b5298613b8b5953c74d88804a" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 56 pickups<br>8:00 - 70 pickups<br>9:00 - 64 pickups<br>10:00 - 81 pickups<br>11:00 - 82 pickups</div>`)[0];
+                popup_75512bb6bf30d1cf8c9867d928cfe74a.setContent(html_34edf34b5298613b8b5953c74d88804a);
+            
+        
+
+        circle_marker_aa623ae603efed3189734bf71dc40e85.bindPopup(popup_75512bb6bf30d1cf8c9867d928cfe74a)
+        ;
+
+        
+    
+    
+            var circle_marker_77280646edd4a18ab57accb06aa038b8 = L.circleMarker(
+                [40.67786295765424, -73.97855991196347],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_a6a636c8226052b2b650649b024905b3 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_32359fee8f54c5826cbf78f568cd2025 = $(`<div id="html_32359fee8f54c5826cbf78f568cd2025" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 7 pickups<br>8:00 - 4 pickups<br>9:00 - 5 pickups<br>10:00 - 4 pickups<br>11:00 - 4 pickups</div>`)[0];
+                popup_a6a636c8226052b2b650649b024905b3.setContent(html_32359fee8f54c5826cbf78f568cd2025);
+            
+        
+
+        circle_marker_77280646edd4a18ab57accb06aa038b8.bindPopup(popup_a6a636c8226052b2b650649b024905b3)
+        ;
+
+        
+    
+    
+            var circle_marker_46d9760fe348612dd08a0063df693250 = L.circleMarker(
+                [40.68988247863058, -73.99219030263473],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_bd6102308a65bcd438dc16e4182daa3c = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_d994a3f40bd7d262da4006d9768a91c8 = $(`<div id="html_d994a3f40bd7d262da4006d9768a91c8" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 70 pickups<br>8:00 - 69 pickups<br>9:00 - 65 pickups<br>10:00 - 66 pickups<br>11:00 - 72 pickups</div>`)[0];
+                popup_bd6102308a65bcd438dc16e4182daa3c.setContent(html_d994a3f40bd7d262da4006d9768a91c8);
+            
+        
+
+        circle_marker_46d9760fe348612dd08a0063df693250.bindPopup(popup_bd6102308a65bcd438dc16e4182daa3c)
+        ;
+
+        
+    
+    
+            var circle_marker_d8ac76d5085bde1d1ed37bd702544adb = L.circleMarker(
+                [40.709711596015204, -74.01124288187208],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_7020ac5fd08579942753b495daf5861b = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_c926a5cde216c6e81b1a20ec347a6066 = $(`<div id="html_c926a5cde216c6e81b1a20ec347a6066" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 100 pickups<br>8:00 - 102 pickups<br>9:00 - 100 pickups<br>10:00 - 113 pickups<br>11:00 - 107 pickups</div>`)[0];
+                popup_7020ac5fd08579942753b495daf5861b.setContent(html_c926a5cde216c6e81b1a20ec347a6066);
+            
+        
+
+        circle_marker_d8ac76d5085bde1d1ed37bd702544adb.bindPopup(popup_7020ac5fd08579942753b495daf5861b)
+        ;
+
+        
+    
+    
+            var circle_marker_b62fd173295752d2f78431122e673d38 = L.circleMarker(
+                [40.71316018538042, -73.95171319980815],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_1b0982c6dc848e08f98d49a4c08d15ad = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_33b5b4009e589cbdb198950d955af014 = $(`<div id="html_33b5b4009e589cbdb198950d955af014" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 22 pickups<br>8:00 - 19 pickups<br>9:00 - 19 pickups<br>10:00 - 15 pickups<br>11:00 - 19 pickups</div>`)[0];
+                popup_1b0982c6dc848e08f98d49a4c08d15ad.setContent(html_33b5b4009e589cbdb198950d955af014);
+            
+        
+
+        circle_marker_b62fd173295752d2f78431122e673d38.bindPopup(popup_1b0982c6dc848e08f98d49a4c08d15ad)
+        ;
+
+        
+    
+    
+            var circle_marker_bf6bf0b12efd4a87907dd445ada070e7 = L.circleMarker(
+                [40.71947961424827, -74.00462585439675],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_af0fd664eae49e2ce546d21cfc1b8647 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_8e48833d84910721004302efa67aef84 = $(`<div id="html_8e48833d84910721004302efa67aef84" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 31 pickups<br>8:00 - 38 pickups<br>9:00 - 26 pickups<br>10:00 - 18 pickups<br>11:00 - 19 pickups</div>`)[0];
+                popup_af0fd664eae49e2ce546d21cfc1b8647.setContent(html_8e48833d84910721004302efa67aef84);
+            
+        
+
+        circle_marker_bf6bf0b12efd4a87907dd445ada070e7.bindPopup(popup_af0fd664eae49e2ce546d21cfc1b8647)
+        ;
+
+        
+    
+    
+            var circle_marker_d2f6f63af3e85862c44b45eafe6ab1cc = L.circleMarker(
+                [40.7222600597641, -73.9904351011451],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_c4e3e8bf5ecfdfdc05b682936f2ea41d = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_8df7eca123077a6c5d94b7043b05b14a = $(`<div id="html_8df7eca123077a6c5d94b7043b05b14a" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 196 pickups<br>8:00 - 205 pickups<br>9:00 - 191 pickups<br>10:00 - 221 pickups<br>11:00 - 220 pickups</div>`)[0];
+                popup_c4e3e8bf5ecfdfdc05b682936f2ea41d.setContent(html_8df7eca123077a6c5d94b7043b05b14a);
+            
+        
+
+        circle_marker_d2f6f63af3e85862c44b45eafe6ab1cc.bindPopup(popup_c4e3e8bf5ecfdfdc05b682936f2ea41d)
+        ;
+
+        
+    
+    
+            var circle_marker_10097a7f47d6facddefd44abb7099003 = L.circleMarker(
+                [40.7275038900577, -74.00114875089074],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_b9282b6b1396731750a427a7c1be18d3 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_50e9dcb53227470ee15cd1a738b6d441 = $(`<div id="html_50e9dcb53227470ee15cd1a738b6d441" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 139 pickups<br>8:00 - 135 pickups<br>9:00 - 123 pickups<br>10:00 - 117 pickups<br>11:00 - 114 pickups</div>`)[0];
+                popup_b9282b6b1396731750a427a7c1be18d3.setContent(html_50e9dcb53227470ee15cd1a738b6d441);
+            
+        
+
+        circle_marker_10097a7f47d6facddefd44abb7099003.bindPopup(popup_b9282b6b1396731750a427a7c1be18d3)
+        ;
+
+        
+    
+    
+            var circle_marker_e962c103d90b836582a5a85ac56fe162 = L.circleMarker(
+                [40.72799681930102, -73.9818080220511],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_3ae4513e6716518330b76d2149e05a5f = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_e9c52b47ada8194c2cf76672734453e9 = $(`<div id="html_e9c52b47ada8194c2cf76672734453e9" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 54 pickups<br>8:00 - 44 pickups<br>9:00 - 48 pickups<br>10:00 - 48 pickups<br>11:00 - 48 pickups</div>`)[0];
+                popup_3ae4513e6716518330b76d2149e05a5f.setContent(html_e9c52b47ada8194c2cf76672734453e9);
+            
+        
+
+        circle_marker_e962c103d90b836582a5a85ac56fe162.bindPopup(popup_3ae4513e6716518330b76d2149e05a5f)
+        ;
+
+        
+    
+    
+            var circle_marker_1db440c7642bf529412ce9900b0f0bcb = L.circleMarker(
+                [40.73435976580101, -73.98770912047459],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_14b81e3bbe1b0b12f9556ca712c5c6e5 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_f608a4db6b32a82f90766239c6afe760 = $(`<div id="html_f608a4db6b32a82f90766239c6afe760" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 6 pickups<br>8:00 - 6 pickups<br>9:00 - 5 pickups<br>10:00 - 5 pickups<br>11:00 - 4 pickups</div>`)[0];
+                popup_14b81e3bbe1b0b12f9556ca712c5c6e5.setContent(html_f608a4db6b32a82f90766239c6afe760);
+            
+        
+
+        circle_marker_1db440c7642bf529412ce9900b0f0bcb.bindPopup(popup_14b81e3bbe1b0b12f9556ca712c5c6e5)
+        ;
+
+        
+    
+    
+            var circle_marker_cc8ccc72807318c2bcb3eb77868ec5bd = L.circleMarker(
+                [40.735276011496005, -73.99815205441789],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_088da3dab54d2b35de41d2d10a6c2c91 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_ed6ab27ea7efa75dc484a3c4a4a38044 = $(`<div id="html_ed6ab27ea7efa75dc484a3c4a4a38044" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 36 pickups<br>8:00 - 37 pickups<br>9:00 - 47 pickups<br>10:00 - 51 pickups<br>11:00 - 39 pickups</div>`)[0];
+                popup_088da3dab54d2b35de41d2d10a6c2c91.setContent(html_ed6ab27ea7efa75dc484a3c4a4a38044);
+            
+        
+
+        circle_marker_cc8ccc72807318c2bcb3eb77868ec5bd.bindPopup(popup_088da3dab54d2b35de41d2d10a6c2c91)
+        ;
+
+        
+    
+    
+            var circle_marker_f2323626d78ad26619b7adb43423cfd0 = L.circleMarker(
+                [40.73962411284447, -73.88243696093558],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_647e33df145c5a568c597b21b9a8bb3a = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_4b71b1b76703076d2b03478640adf585 = $(`<div id="html_4b71b1b76703076d2b03478640adf585" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 38 pickups<br>8:00 - 31 pickups<br>9:00 - 22 pickups<br>10:00 - 19 pickups<br>11:00 - 15 pickups</div>`)[0];
+                popup_647e33df145c5a568c597b21b9a8bb3a.setContent(html_4b71b1b76703076d2b03478640adf585);
+            
+        
+
+        circle_marker_f2323626d78ad26619b7adb43423cfd0.bindPopup(popup_647e33df145c5a568c597b21b9a8bb3a)
+        ;
+
+        
+    
+    
+            var circle_marker_9baf66a33865c2fc90d14151e7c75297 = L.circleMarker(
+                [40.741681802911536, -74.00476695274784],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_43e1a142108e686e509f116a5bc17777 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_37583977c831cab3518357c9a9c87ed6 = $(`<div id="html_37583977c831cab3518357c9a9c87ed6" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 5 pickups<br>8:00 - 5 pickups<br>9:00 - 3 pickups<br>10:00 - 3 pickups<br>11:00 - 3 pickups</div>`)[0];
+                popup_43e1a142108e686e509f116a5bc17777.setContent(html_37583977c831cab3518357c9a9c87ed6);
+            
+        
+
+        circle_marker_9baf66a33865c2fc90d14151e7c75297.bindPopup(popup_43e1a142108e686e509f116a5bc17777)
+        ;
+
+        
+    
+    
+            var circle_marker_d57e1c70f94e1adb438276ec141c1720 = L.circleMarker(
+                [40.74269698623996, -73.99169560420432],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_7448c75e40f47a87a77c6589199efec0 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_a8b22484ac142263900d6391c16ce529 = $(`<div id="html_a8b22484ac142263900d6391c16ce529" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 124 pickups<br>8:00 - 119 pickups<br>9:00 - 120 pickups<br>10:00 - 116 pickups<br>11:00 - 113 pickups</div>`)[0];
+                popup_7448c75e40f47a87a77c6589199efec0.setContent(html_a8b22484ac142263900d6391c16ce529);
+            
+        
+
+        circle_marker_d57e1c70f94e1adb438276ec141c1720.bindPopup(popup_7448c75e40f47a87a77c6589199efec0)
+        ;
+
+        
+    
+    
+            var circle_marker_f00c4b20c0229cb6e814d9fa9a10cd2e = L.circleMarker(
+                [40.74380770511267, -73.98065833746243],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_0117242b86bc713b818ac11f8c6c5585 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_9669a94c33c67baa992ac759ba41aa7e = $(`<div id="html_9669a94c33c67baa992ac759ba41aa7e" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 70 pickups<br>8:00 - 95 pickups<br>9:00 - 114 pickups<br>10:00 - 112 pickups<br>11:00 - 140 pickups</div>`)[0];
+                popup_0117242b86bc713b818ac11f8c6c5585.setContent(html_9669a94c33c67baa992ac759ba41aa7e);
+            
+        
+
+        circle_marker_f00c4b20c0229cb6e814d9fa9a10cd2e.bindPopup(popup_0117242b86bc713b818ac11f8c6c5585)
+        ;
+
+        
+    
+    
+            var circle_marker_930be505cc468667a89787ff8d0c3fbd = L.circleMarker(
+                [40.75002569783834, -73.99300054391342],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_50a58b7bed8de7b56380deac03ff61f9 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_516f2c937fa303e0c795713e3950b0a2 = $(`<div id="html_516f2c937fa303e0c795713e3950b0a2" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 2 pickups<br>8:00 - 2 pickups<br>9:00 - 2 pickups<br>10:00 - 2 pickups<br>11:00 - 3 pickups</div>`)[0];
+                popup_50a58b7bed8de7b56380deac03ff61f9.setContent(html_516f2c937fa303e0c795713e3950b0a2);
+            
+        
+
+        circle_marker_930be505cc468667a89787ff8d0c3fbd.bindPopup(popup_50a58b7bed8de7b56380deac03ff61f9)
+        ;
+
+        
+    
+    
+            var circle_marker_5d474e8a5a9f108da99ab27fdc58ad66 = L.circleMarker(
+                [40.752191213241304, -73.97693940718493],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_6846579b5131aff21bed8e7ba2d418d5 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_e1a4130544f3c673c3027d545578d3e8 = $(`<div id="html_e1a4130544f3c673c3027d545578d3e8" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 68 pickups<br>8:00 - 62 pickups<br>9:00 - 58 pickups<br>10:00 - 65 pickups<br>11:00 - 71 pickups</div>`)[0];
+                popup_6846579b5131aff21bed8e7ba2d418d5.setContent(html_e1a4130544f3c673c3027d545578d3e8);
+            
+        
+
+        circle_marker_5d474e8a5a9f108da99ab27fdc58ad66.bindPopup(popup_6846579b5131aff21bed8e7ba2d418d5)
+        ;
+
+        
+    
+    
+            var circle_marker_7e46a87231c32072e3b2606b0e1faaa2 = L.circleMarker(
+                [40.75628769975205, -73.96815349336768],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_eef97e563ab9b487227d8e15186392b4 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_449abc318a86610a57e23e0283c3218c = $(`<div id="html_449abc318a86610a57e23e0283c3218c" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 30 pickups<br>8:00 - 32 pickups<br>9:00 - 26 pickups<br>10:00 - 30 pickups<br>11:00 - 34 pickups</div>`)[0];
+                popup_eef97e563ab9b487227d8e15186392b4.setContent(html_449abc318a86610a57e23e0283c3218c);
+            
+        
+
+        circle_marker_7e46a87231c32072e3b2606b0e1faaa2.bindPopup(popup_eef97e563ab9b487227d8e15186392b4)
+        ;
+
+        
+    
+    
+            var circle_marker_aaa32646b95f2641e9ea5c58323f3811 = L.circleMarker(
+                [40.75683975641707, -73.98766465193103],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_2119e74269a9f34fa5ecf2b4d00e032f = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_4533a53ce2f8df839928d5d516f1d3ae = $(`<div id="html_4533a53ce2f8df839928d5d516f1d3ae" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 151 pickups<br>8:00 - 144 pickups<br>9:00 - 152 pickups<br>10:00 - 147 pickups<br>11:00 - 135 pickups</div>`)[0];
+                popup_2119e74269a9f34fa5ecf2b4d00e032f.setContent(html_4533a53ce2f8df839928d5d516f1d3ae);
+            
+        
+
+        circle_marker_aaa32646b95f2641e9ea5c58323f3811.bindPopup(popup_2119e74269a9f34fa5ecf2b4d00e032f)
+        ;
+
+        
+    
+    
+            var circle_marker_0cc1dc5936cb196619db2a5f4b046f1e = L.circleMarker(
+                [40.756897014367645, -73.92489608097267],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_fde482e27b90e3072577722a6ba03a06 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_5bf5ca136d771c2b7f22308d909edcac = $(`<div id="html_5bf5ca136d771c2b7f22308d909edcac" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 21 pickups<br>8:00 - 25 pickups<br>9:00 - 21 pickups<br>10:00 - 29 pickups<br>11:00 - 33 pickups</div>`)[0];
+                popup_fde482e27b90e3072577722a6ba03a06.setContent(html_5bf5ca136d771c2b7f22308d909edcac);
+            
+        
+
+        circle_marker_0cc1dc5936cb196619db2a5f4b046f1e.bindPopup(popup_fde482e27b90e3072577722a6ba03a06)
+        ;
+
+        
+    
+    
+            var circle_marker_2bd1b165599cece0ec18fa5fb0e5280b = L.circleMarker(
+                [40.75948696581029, -73.99748124981032],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_7fd3d7bfef6d74fdd18b6ed7af88fa34 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_f8cb5b524e99d663f2bfb06140638a90 = $(`<div id="html_f8cb5b524e99d663f2bfb06140638a90" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 2 pickups<br>8:00 - 2 pickups<br>9:00 - 2 pickups<br>10:00 - 2 pickups<br>11:00 - 2 pickups</div>`)[0];
+                popup_7fd3d7bfef6d74fdd18b6ed7af88fa34.setContent(html_f8cb5b524e99d663f2bfb06140638a90);
+            
+        
+
+        circle_marker_2bd1b165599cece0ec18fa5fb0e5280b.bindPopup(popup_7fd3d7bfef6d74fdd18b6ed7af88fa34)
+        ;
+
+        
+    
+    
+            var circle_marker_044c04fa13b6bab00c1417b67157b713 = L.circleMarker(
+                [40.76198687000227, -73.97454789040707],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_00fb89f1622c72fca09d1bd11430db1e = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_03da9dfeda399f7ca144175006e65dfc = $(`<div id="html_03da9dfeda399f7ca144175006e65dfc" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 107 pickups<br>8:00 - 77 pickups<br>9:00 - 72 pickups<br>10:00 - 71 pickups<br>11:00 - 55 pickups</div>`)[0];
+                popup_00fb89f1622c72fca09d1bd11430db1e.setContent(html_03da9dfeda399f7ca144175006e65dfc);
+            
+        
+
+        circle_marker_044c04fa13b6bab00c1417b67157b713.bindPopup(popup_00fb89f1622c72fca09d1bd11430db1e)
+        ;
+
+        
+    
+    
+            var circle_marker_ea3b3fd1f6a5d72156c25d003c84fd67 = L.circleMarker(
+                [40.76383898481395, -73.98279112787046],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_758e4ef115a6a157b9aa2929bb9fa69e = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_dd858ccbc16ca6c6a1cf1f4f71485992 = $(`<div id="html_dd858ccbc16ca6c6a1cf1f4f71485992" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 58 pickups<br>8:00 - 52 pickups<br>9:00 - 51 pickups<br>10:00 - 55 pickups<br>11:00 - 52 pickups</div>`)[0];
+                popup_758e4ef115a6a157b9aa2929bb9fa69e.setContent(html_dd858ccbc16ca6c6a1cf1f4f71485992);
+            
+        
+
+        circle_marker_ea3b3fd1f6a5d72156c25d003c84fd67.bindPopup(popup_758e4ef115a6a157b9aa2929bb9fa69e)
+        ;
+
+        
+    
+    
+            var circle_marker_d71d61436505c5f0212148cd31fe22fa = L.circleMarker(
+                [40.76507225504219, -73.96535123747391],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_c50f23138f5f6240e0afea9758c4f2d4 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_7ec63dac592d78ca4cc42d165bc96952 = $(`<div id="html_7ec63dac592d78ca4cc42d165bc96952" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 17 pickups<br>8:00 - 25 pickups<br>9:00 - 37 pickups<br>10:00 - 27 pickups<br>11:00 - 17 pickups</div>`)[0];
+                popup_c50f23138f5f6240e0afea9758c4f2d4.setContent(html_7ec63dac592d78ca4cc42d165bc96952);
+            
+        
+
+        circle_marker_d71d61436505c5f0212148cd31fe22fa.bindPopup(popup_c50f23138f5f6240e0afea9758c4f2d4)
+        ;
+
+        
+    
+    
+            var circle_marker_21bf46581f203e07f9b0281f30998c25 = L.circleMarker(
+                [40.76749121243213, -73.95621509923748],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_f903c155598481ed0988423da9b1f727 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_4d68468458be0812c3bc3954b4bd2eba = $(`<div id="html_4d68468458be0812c3bc3954b4bd2eba" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 8 pickups<br>8:00 - 8 pickups<br>9:00 - 7 pickups<br>10:00 - 9 pickups<br>11:00 - 11 pickups</div>`)[0];
+                popup_f903c155598481ed0988423da9b1f727.setContent(html_4d68468458be0812c3bc3954b4bd2eba);
+            
+        
+
+        circle_marker_21bf46581f203e07f9b0281f30998c25.bindPopup(popup_f903c155598481ed0988423da9b1f727)
+        ;
+
+        
+    
+    
+            var circle_marker_47172a992295550a1d1df6a7c426ea3b = L.circleMarker(
+                [40.76949366905706, -73.86341090168027],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_f56ad7e5d26adb371b84f54ed0a94517 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_b59b17209c195f4ffb7ee301458dd3a9 = $(`<div id="html_b59b17209c195f4ffb7ee301458dd3a9" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 26 pickups<br>8:00 - 39 pickups<br>9:00 - 30 pickups<br>10:00 - 25 pickups<br>11:00 - 19 pickups</div>`)[0];
+                popup_f56ad7e5d26adb371b84f54ed0a94517.setContent(html_b59b17209c195f4ffb7ee301458dd3a9);
+            
+        
+
+        circle_marker_47172a992295550a1d1df6a7c426ea3b.bindPopup(popup_f56ad7e5d26adb371b84f54ed0a94517)
+        ;
+
+        
+    
+    
+            var circle_marker_d7f2c6c89181cd362cbf26d7865cc3dd = L.circleMarker(
+                [40.77044209917091, -73.98677924572048],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_d673f40908d665b2ff90765004f433cc = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_fcb5557d5c89ed5b1166c179f0e684cb = $(`<div id="html_fcb5557d5c89ed5b1166c179f0e684cb" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 203 pickups<br>8:00 - 191 pickups<br>9:00 - 190 pickups<br>10:00 - 175 pickups<br>11:00 - 195 pickups</div>`)[0];
+                popup_d673f40908d665b2ff90765004f433cc.setContent(html_fcb5557d5c89ed5b1166c179f0e684cb);
+            
+        
+
+        circle_marker_d7f2c6c89181cd362cbf26d7865cc3dd.bindPopup(popup_d673f40908d665b2ff90765004f433cc)
+        ;
+
+        
+    
+    
+            var circle_marker_3ab5b1cc7c537ad57ebddcc4a4bab8f3 = L.circleMarker(
+                [40.77383574572476, -73.87353891484877],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_54a5768e6092e07c0f4795143281fd35 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_8b8bbb74630cf66f52d9e60f3e5a346e = $(`<div id="html_8b8bbb74630cf66f52d9e60f3e5a346e" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 59 pickups<br>8:00 - 55 pickups<br>9:00 - 56 pickups<br>10:00 - 52 pickups<br>11:00 - 55 pickups</div>`)[0];
+                popup_54a5768e6092e07c0f4795143281fd35.setContent(html_8b8bbb74630cf66f52d9e60f3e5a346e);
+            
+        
+
+        circle_marker_3ab5b1cc7c537ad57ebddcc4a4bab8f3.bindPopup(popup_54a5768e6092e07c0f4795143281fd35)
+        ;
+
+        
+    
+    
+            var circle_marker_518c8e0f980b98efb15174c5e4ff4899 = L.circleMarker(
+                [40.776469087555434, -73.96034766556758],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_981b975e3261d9b8120425caff9d4c1e = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_c68b6ddd470800823998b590675d5540 = $(`<div id="html_c68b6ddd470800823998b590675d5540" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 139 pickups<br>8:00 - 147 pickups<br>9:00 - 138 pickups<br>10:00 - 146 pickups<br>11:00 - 149 pickups</div>`)[0];
+                popup_981b975e3261d9b8120425caff9d4c1e.setContent(html_c68b6ddd470800823998b590675d5540);
+            
+        
+
+        circle_marker_518c8e0f980b98efb15174c5e4ff4899.bindPopup(popup_981b975e3261d9b8120425caff9d4c1e)
+        ;
+
+        
+    
+    
+            var circle_marker_4bc11a98dfa63bc740e57fc634e695d6 = L.circleMarker(
+                [40.77737228967126, -73.94734282937426],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_338d5faa90ee640786322d7ad88fa175 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_c546d47651f818d613d9b93f0c05cd16 = $(`<div id="html_c546d47651f818d613d9b93f0c05cd16" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 18 pickups<br>8:00 - 13 pickups<br>9:00 - 11 pickups<br>10:00 - 9 pickups<br>11:00 - 10 pickups</div>`)[0];
+                popup_338d5faa90ee640786322d7ad88fa175.setContent(html_c546d47651f818d613d9b93f0c05cd16);
+            
+        
+
+        circle_marker_4bc11a98dfa63bc740e57fc634e695d6.bindPopup(popup_338d5faa90ee640786322d7ad88fa175)
+        ;
+
+        
+    
+    
+            var circle_marker_73c79050ad00a2488b4fe7c1349000d4 = L.circleMarker(
+                [40.77748184806422, -73.95315211045114],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_ede471b9b1863c0c8369ad3df37fea80 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_dc1dd9c0261dc5514e46063a2d2fb439 = $(`<div id="html_dc1dd9c0261dc5514e46063a2d2fb439" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 15 pickups<br>8:00 - 13 pickups<br>9:00 - 24 pickups<br>10:00 - 22 pickups<br>11:00 - 19 pickups</div>`)[0];
+                popup_ede471b9b1863c0c8369ad3df37fea80.setContent(html_dc1dd9c0261dc5514e46063a2d2fb439);
+            
+        
+
+        circle_marker_73c79050ad00a2488b4fe7c1349000d4.bindPopup(popup_ede471b9b1863c0c8369ad3df37fea80)
+        ;
+
+        
+    
+    
+            var circle_marker_52b1bc1b2629f152a4fe79ee563c6195 = L.circleMarker(
+                [40.777871754016886, -73.98080698284741],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_5f6174719d65429706224f7c5e52a833 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_6321a30f16782da1c2f690dd9e12aeca = $(`<div id="html_6321a30f16782da1c2f690dd9e12aeca" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 20 pickups<br>8:00 - 20 pickups<br>9:00 - 23 pickups<br>10:00 - 21 pickups<br>11:00 - 18 pickups</div>`)[0];
+                popup_5f6174719d65429706224f7c5e52a833.setContent(html_6321a30f16782da1c2f690dd9e12aeca);
+            
+        
+
+        circle_marker_52b1bc1b2629f152a4fe79ee563c6195.bindPopup(popup_5f6174719d65429706224f7c5e52a833)
+        ;
+
+        
+    
+    
+            var circle_marker_1bbc5556b4bd51f72ede820e34541803 = L.circleMarker(
+                [40.78767432790671, -73.97394776931536],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_7fe860cb9cf16bb802d238999d3a64e0 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_1e95cba0d8e30c57fe06fbcc76ba8aeb = $(`<div id="html_1e95cba0d8e30c57fe06fbcc76ba8aeb" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 86 pickups<br>8:00 - 83 pickups<br>9:00 - 81 pickups<br>10:00 - 75 pickups<br>11:00 - 81 pickups</div>`)[0];
+                popup_7fe860cb9cf16bb802d238999d3a64e0.setContent(html_1e95cba0d8e30c57fe06fbcc76ba8aeb);
+            
+        
+
+        circle_marker_1bbc5556b4bd51f72ede820e34541803.bindPopup(popup_7fe860cb9cf16bb802d238999d3a64e0)
+        ;
+
+        
+    
+    
+            var circle_marker_99dadd127fd36f212d62413d437384ab = L.circleMarker(
+                [40.78793089102346, -73.9503086475616],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_9020054f6ac14bb8ea1483fd578b9e48 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_61a9786556de1b5c368e4d734e69f13e = $(`<div id="html_61a9786556de1b5c368e4d734e69f13e" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 5 pickups<br>8:00 - 5 pickups<br>9:00 - 6 pickups<br>10:00 - 6 pickups<br>11:00 - 9 pickups</div>`)[0];
+                popup_9020054f6ac14bb8ea1483fd578b9e48.setContent(html_61a9786556de1b5c368e4d734e69f13e);
+            
+        
+
+        circle_marker_99dadd127fd36f212d62413d437384ab.bindPopup(popup_9020054f6ac14bb8ea1483fd578b9e48)
+        ;
+
+        
+    
+    
+            var circle_marker_572a6f23b06c59ffc55d68650e04ca98 = L.circleMarker(
+                [40.798587295142084, -73.9667247678294],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_7493caecc3154ae677689d2be76602e7 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_3724c9f914e003e7aacda9ef489b94da = $(`<div id="html_3724c9f914e003e7aacda9ef489b94da" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 8 pickups<br>8:00 - 9 pickups<br>9:00 - 8 pickups<br>10:00 - 8 pickups<br>11:00 - 7 pickups</div>`)[0];
+                popup_7493caecc3154ae677689d2be76602e7.setContent(html_3724c9f914e003e7aacda9ef489b94da);
+            
+        
+
+        circle_marker_572a6f23b06c59ffc55d68650e04ca98.bindPopup(popup_7493caecc3154ae677689d2be76602e7)
+        ;
+
+        
+    
+    
+            var circle_marker_ad25e5b31c209386626ce6ee543a58e8 = L.circleMarker(
+                [40.80665893074852, -73.95874286147784],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_baf3d586edf8d9aded0e0762e3a1a3b7 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_8010865e5fe9ff46b2a603f4b589ca5f = $(`<div id="html_8010865e5fe9ff46b2a603f4b589ca5f" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 80 pickups<br>8:00 - 72 pickups<br>9:00 - 82 pickups<br>10:00 - 75 pickups<br>11:00 - 80 pickups</div>`)[0];
+                popup_baf3d586edf8d9aded0e0762e3a1a3b7.setContent(html_8010865e5fe9ff46b2a603f4b589ca5f);
+            
+        
+
+        circle_marker_ad25e5b31c209386626ce6ee543a58e8.bindPopup(popup_baf3d586edf8d9aded0e0762e3a1a3b7)
+        ;
+
+        
+    
+    
+            var circle_marker_e5681667af84100a4696aa9a377f1398 = L.circleMarker(
+                [40.8145770233023, -73.94379659294229],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_f88f0d644c178a95bab1987242fd0eba = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_547eecb13aa7907e95a048f53e0a8e81 = $(`<div id="html_547eecb13aa7907e95a048f53e0a8e81" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 10 pickups<br>8:00 - 10 pickups<br>9:00 - 10 pickups<br>10:00 - 10 pickups<br>11:00 - 10 pickups</div>`)[0];
+                popup_f88f0d644c178a95bab1987242fd0eba.setContent(html_547eecb13aa7907e95a048f53e0a8e81);
+            
+        
+
+        circle_marker_e5681667af84100a4696aa9a377f1398.bindPopup(popup_f88f0d644c178a95bab1987242fd0eba)
+        ;
+
+        
+    
+    
+            var circle_marker_671ab3a24f902f028fae51f776c1c1f8 = L.circleMarker(
+                [40.849123266678816, -73.92744663093663],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_91409b4bd9ff1418344fc0368e32e252);
+        
+    
+        var popup_28e2b82bcd2fd74ba2e50cbfd5c64ba0 = L.popup({"maxWidth": 300});
+
+        
+            
+                var html_af9c9929cda0c1d8f06b1f42612546cc = $(`<div id="html_af9c9929cda0c1d8f06b1f42612546cc" style="width: 100.0%; height: 100.0%;"><b>Predicted Pickups:</b><br>7:00 - 155 pickups<br>8:00 - 142 pickups<br>9:00 - 138 pickups<br>10:00 - 171 pickups<br>11:00 - 182 pickups</div>`)[0];
+                popup_28e2b82bcd2fd74ba2e50cbfd5c64ba0.setContent(html_af9c9929cda0c1d8f06b1f42612546cc);
+            
+        
+
+        circle_marker_671ab3a24f902f028fae51f776c1c1f8.bindPopup(popup_28e2b82bcd2fd74ba2e50cbfd5c64ba0)
+        ;
+
+        
+    
+</script>
+</html>
